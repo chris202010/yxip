@@ -82,24 +82,24 @@
 131.186.25.156:2087#KR-10#zip.cm.edu.kg
 131.186.26.94:443#KR-11#zip.cm.edu.kg
 140.245.65.122:443#KR-12#zip.cm.edu.kg
-140.245.70.145:443#KR-13#zip.cm.edu.kg
-141.164.34.193:443#KR-14#zip.cm.edu.kg
-141.164.44.60:2053#KR-15#zip.cm.edu.kg
-141.164.44.60:443#KR-16#zip.cm.edu.kg
-141.164.52.204:443#KR-17#zip.cm.edu.kg
-146.56.187.1:8443#KR-18#zip.cm.edu.kg
-146.56.188.74:443#KR-19#zip.cm.edu.kg
-152.67.199.150:443#KR-20#zip.cm.edu.kg
-152.67.210.234:443#KR-21#zip.cm.edu.kg
-152.70.237.30:8443#KR-22#zip.cm.edu.kg
-158.247.210.172:443#KR-23#zip.cm.edu.kg
-158.247.220.241:443#KR-24#zip.cm.edu.kg
-158.247.253.111:2087#KR-25#zip.cm.edu.kg
-158.247.253.111:8443#KR-26#zip.cm.edu.kg
-161.118.153.136:443#KR-27#zip.cm.edu.kg
-168.107.36.135:443#KR-28#zip.cm.edu.kg
-168.107.40.4:8443#KR-29#zip.cm.edu.kg
-193.122.115.184:443#KR-30#zip.cm.edu.kg
+141.164.34.193:443#KR-13#zip.cm.edu.kg
+141.164.44.60:2053#KR-14#zip.cm.edu.kg
+141.164.44.60:443#KR-15#zip.cm.edu.kg
+141.164.52.204:443#KR-16#zip.cm.edu.kg
+146.56.187.1:8443#KR-17#zip.cm.edu.kg
+146.56.188.74:443#KR-18#zip.cm.edu.kg
+152.67.199.150:443#KR-19#zip.cm.edu.kg
+152.67.210.234:443#KR-20#zip.cm.edu.kg
+152.70.237.30:8443#KR-21#zip.cm.edu.kg
+158.247.210.172:443#KR-22#zip.cm.edu.kg
+158.247.220.241:443#KR-23#zip.cm.edu.kg
+158.247.253.111:2087#KR-24#zip.cm.edu.kg
+158.247.253.111:8443#KR-25#zip.cm.edu.kg
+161.118.153.136:443#KR-26#zip.cm.edu.kg
+168.107.36.135:443#KR-27#zip.cm.edu.kg
+168.107.40.4:8443#KR-28#zip.cm.edu.kg
+193.122.115.184:443#KR-29#zip.cm.edu.kg
+193.122.119.241:443#KR-30#zip.cm.edu.kg
 
 103.195.188.66:12222#SG-1#github
 129.150.35.29:587#SG-2#github
@@ -202,33 +202,33 @@
 198.41.194.162#加拿大 安大略-44#Cloudflare, Inc.
 198.41.208.15#加拿大 安大略-45#Cloudflare, Inc.
 198.41.208.224#加拿大 安大略-46#Cloudflare, Inc.
-198.41.214.141#加拿大 安大略-47#Cloudflare, Inc.
+198.41.211.130#加拿大 安大略-47#Cloudflare, Inc.
+198.41.214.141#加拿大 安大略-48#Cloudflare, Inc.
 
 190.93.244.201#哥斯达黎加 Provincia de San José-1#Cloudflare, Inc.
 190.93.246.67#哥斯达黎加 Provincia de San José-2#Cloudflare, Inc.
 190.93.247.169#哥斯达黎加 Provincia de San José-3#Cloudflare, Inc.
 
-172.66.193.154#美国 弗吉尼亚州-1#Cloudflare, Inc.
-
-104.16.139.204#美国 新泽西州-1#Cloudflare, Inc.
-104.16.156.233#美国 新泽西州-2#Cloudflare, Inc.
-104.16.182.153#美国 新泽西州-3#Cloudflare, Inc.
-104.16.232.223#美国 新泽西州-4#Cloudflare, Inc.
+104.16.137.142#美国 新泽西州-1#Cloudflare, Inc.
+104.16.155.104#美国 新泽西州-2#Cloudflare, Inc.
+104.16.232.223#美国 新泽西州-3#Cloudflare, Inc.
+104.16.36.166#美国 新泽西州-4#Cloudflare, Inc.
 104.17.127.110#美国 新泽西州-5#Cloudflare, Inc.
-104.17.223.221#美国 新泽西州-6#Cloudflare, Inc.
-104.18.228.35#美国 新泽西州-7#Cloudflare, Inc.
-104.19.150.34#美国 新泽西州-8#Cloudflare, Inc.
-104.19.35.137#美国 新泽西州-9#Cloudflare, Inc.
-104.19.48.112#美国 新泽西州-10#Cloudflare, Inc.
-104.19.49.249#美国 新泽西州-11#Cloudflare, Inc.
-104.19.57.126#美国 新泽西州-12#Cloudflare, Inc.
-104.27.21.118#美国 新泽西州-13#Cloudflare, Inc.
-162.159.249.121#美国 新泽西州-14#Cloudflare, Inc.
-172.64.154.31#美国 新泽西州-15#Cloudflare, Inc.
-172.64.156.187#美国 新泽西州-16#Cloudflare, Inc.
-172.64.159.232#美国 新泽西州-17#Cloudflare, Inc.
-172.64.229.123#美国 新泽西州-18#Cloudflare, Inc.
-172.64.229.79#美国 新泽西州-19#Cloudflare, Inc.
+104.17.221.184#美国 新泽西州-6#Cloudflare, Inc.
+104.17.44.164#美国 新泽西州-7#Cloudflare, Inc.
+104.17.49.85#美国 新泽西州-8#Cloudflare, Inc.
+104.17.93.236#美国 新泽西州-9#Cloudflare, Inc.
+104.18.103.191#美国 新泽西州-10#Cloudflare, Inc.
+104.18.188.75#美国 新泽西州-11#Cloudflare, Inc.
+104.18.228.35#美国 新泽西州-12#Cloudflare, Inc.
+104.18.43.72#美国 新泽西州-13#Cloudflare, Inc.
+104.21.16.95#美国 新泽西州-14#Cloudflare, Inc.
+104.27.21.118#美国 新泽西州-15#Cloudflare, Inc.
+172.64.155.149#美国 新泽西州-16#Cloudflare, Inc.
+172.64.229.108#美国 新泽西州-17#Cloudflare, Inc.
+172.64.229.145#美国 新泽西州-18#Cloudflare, Inc.
+172.67.175.148#美国 新泽西州-19#Cloudflare, Inc.
+172.67.76.137#美国 新泽西州-20#Cloudflare, Inc.
 
 104.16.241.229#美国 纽约州-1#Cloudflare, Inc.
 104.21.91.19#美国 纽约州-2#Cloudflare, Inc.
