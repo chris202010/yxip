@@ -202,33 +202,44 @@
 198.41.194.162#加拿大 安大略-44#Cloudflare, Inc.
 198.41.208.15#加拿大 安大略-45#Cloudflare, Inc.
 198.41.208.224#加拿大 安大略-46#Cloudflare, Inc.
-198.41.211.130#加拿大 安大略-47#Cloudflare, Inc.
-198.41.214.141#加拿大 安大略-48#Cloudflare, Inc.
+198.41.214.141#加拿大 安大略-47#Cloudflare, Inc.
 
 190.93.244.201#哥斯达黎加 Provincia de San José-1#Cloudflare, Inc.
 190.93.246.67#哥斯达黎加 Provincia de San José-2#Cloudflare, Inc.
 190.93.247.169#哥斯达黎加 Provincia de San José-3#Cloudflare, Inc.
 
-104.16.137.142#美国 新泽西州-1#Cloudflare, Inc.
-104.16.155.104#美国 新泽西州-2#Cloudflare, Inc.
-104.16.232.223#美国 新泽西州-3#Cloudflare, Inc.
-104.16.36.166#美国 新泽西州-4#Cloudflare, Inc.
-104.17.127.110#美国 新泽西州-5#Cloudflare, Inc.
-104.17.221.184#美国 新泽西州-6#Cloudflare, Inc.
-104.17.44.164#美国 新泽西州-7#Cloudflare, Inc.
-104.17.49.85#美国 新泽西州-8#Cloudflare, Inc.
-104.17.93.236#美国 新泽西州-9#Cloudflare, Inc.
-104.18.103.191#美国 新泽西州-10#Cloudflare, Inc.
-104.18.188.75#美国 新泽西州-11#Cloudflare, Inc.
-104.18.228.35#美国 新泽西州-12#Cloudflare, Inc.
-104.18.43.72#美国 新泽西州-13#Cloudflare, Inc.
-104.21.16.95#美国 新泽西州-14#Cloudflare, Inc.
-104.27.21.118#美国 新泽西州-15#Cloudflare, Inc.
-172.64.155.149#美国 新泽西州-16#Cloudflare, Inc.
-172.64.229.108#美国 新泽西州-17#Cloudflare, Inc.
-172.64.229.145#美国 新泽西州-18#Cloudflare, Inc.
-172.67.175.148#美国 新泽西州-19#Cloudflare, Inc.
-172.67.76.137#美国 新泽西州-20#Cloudflare, Inc.
+172.66.136.205#美国 弗吉尼亚州-1#Cloudflare, Inc.
+172.66.141.241#美国 弗吉尼亚州-2#Cloudflare, Inc.
+172.66.202.23#美国 弗吉尼亚州-3#Cloudflare, Inc.
+
+104.16.138.119#美国 新泽西州-1#Cloudflare, Inc.
+104.16.145.7#美国 新泽西州-2#Cloudflare, Inc.
+104.16.152.80#美国 新泽西州-3#Cloudflare, Inc.
+104.16.232.223#美国 新泽西州-4#Cloudflare, Inc.
+104.17.1.159#美国 新泽西州-5#Cloudflare, Inc.
+104.17.127.110#美国 新泽西州-6#Cloudflare, Inc.
+104.17.168.41#美国 新泽西州-7#Cloudflare, Inc.
+104.17.191.168#美国 新泽西州-8#Cloudflare, Inc.
+104.17.191.191#美国 新泽西州-9#Cloudflare, Inc.
+104.17.214.42#美国 新泽西州-10#Cloudflare, Inc.
+104.17.52.173#美国 新泽西州-11#Cloudflare, Inc.
+104.17.96.29#美国 新泽西州-12#Cloudflare, Inc.
+104.17.97.144#美国 新泽西州-13#Cloudflare, Inc.
+104.18.228.35#美国 新泽西州-14#Cloudflare, Inc.
+104.18.24.136#美国 新泽西州-15#Cloudflare, Inc.
+104.18.75.194#美国 新泽西州-16#Cloudflare, Inc.
+104.19.74.163#美国 新泽西州-17#Cloudflare, Inc.
+104.21.82.31#美国 新泽西州-18#Cloudflare, Inc.
+104.27.21.118#美国 新泽西州-19#Cloudflare, Inc.
+172.64.144.13#美国 新泽西州-20#Cloudflare, Inc.
+172.64.145.85#美国 新泽西州-21#Cloudflare, Inc.
+172.64.147.193#美国 新泽西州-22#Cloudflare, Inc.
+172.64.157.175#美国 新泽西州-23#Cloudflare, Inc.
+172.64.157.193#美国 新泽西州-24#Cloudflare, Inc.
+172.64.158.157#美国 新泽西州-25#Cloudflare, Inc.
+172.64.159.182#美国 新泽西州-26#Cloudflare, Inc.
+172.64.229.108#美国 新泽西州-27#Cloudflare, Inc.
+172.64.229.145#美国 新泽西州-28#Cloudflare, Inc.
 
 104.16.241.229#美国 纽约州-1#Cloudflare, Inc.
 104.21.91.19#美国 纽约州-2#Cloudflare, Inc.
