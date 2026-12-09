@@ -208,29 +208,30 @@
 190.93.246.67#哥斯达黎加 Provincia de San José-2#Cloudflare, Inc.
 190.93.247.169#哥斯达黎加 Provincia de San José-3#Cloudflare, Inc.
 
-162.159.160.13#法国 法兰西岛-1#Cloudflare, Inc.
-162.159.160.235#法国 法兰西岛-2#Cloudflare, Inc.
+162.159.160.235#法国 法兰西岛-1#Cloudflare, Inc.
+
+172.66.199.128#美国 弗吉尼亚州-1#Cloudflare, Inc.
 
 104.16.232.223#美国 新泽西州-1#Cloudflare, Inc.
-104.17.127.110#美国 新泽西州-2#Cloudflare, Inc.
-104.17.227.91#美国 新泽西州-3#Cloudflare, Inc.
-104.17.230.69#美国 新泽西州-4#Cloudflare, Inc.
-104.18.228.35#美国 新泽西州-5#Cloudflare, Inc.
-104.19.102.66#美国 新泽西州-6#Cloudflare, Inc.
-104.19.90.183#美国 新泽西州-7#Cloudflare, Inc.
-104.20.48.214#美国 新泽西州-8#Cloudflare, Inc.
-104.20.51.167#美国 新泽西州-9#Cloudflare, Inc.
-104.20.53.97#美国 新泽西州-10#Cloudflare, Inc.
-104.20.55.34#美国 新泽西州-11#Cloudflare, Inc.
-104.20.58.50#美国 新泽西州-12#Cloudflare, Inc.
-104.20.59.62#美国 新泽西州-13#Cloudflare, Inc.
-104.21.221.245#美国 新泽西州-14#Cloudflare, Inc.
-104.24.41.103#美国 新泽西州-15#Cloudflare, Inc.
-104.27.21.118#美国 新泽西州-16#Cloudflare, Inc.
-172.64.229.227#美国 新泽西州-17#Cloudflare, Inc.
-172.64.229.52#美国 新泽西州-18#Cloudflare, Inc.
-172.64.68.16#美国 新泽西州-19#Cloudflare, Inc.
-172.67.76.190#美国 新泽西州-20#Cloudflare, Inc.
+104.17.101.22#美国 新泽西州-2#Cloudflare, Inc.
+104.17.114.40#美国 新泽西州-3#Cloudflare, Inc.
+104.17.127.110#美国 新泽西州-4#Cloudflare, Inc.
+104.17.180.82#美国 新泽西州-5#Cloudflare, Inc.
+104.17.184.185#美国 新泽西州-6#Cloudflare, Inc.
+104.17.185.167#美国 新泽西州-7#Cloudflare, Inc.
+104.17.188.171#美国 新泽西州-8#Cloudflare, Inc.
+104.17.214.103#美国 新泽西州-9#Cloudflare, Inc.
+104.17.218.119#美国 新泽西州-10#Cloudflare, Inc.
+104.18.228.35#美国 新泽西州-11#Cloudflare, Inc.
+104.19.65.101#美国 新泽西州-12#Cloudflare, Inc.
+104.21.90.142#美国 新泽西州-13#Cloudflare, Inc.
+104.24.52.151#美国 新泽西州-14#Cloudflare, Inc.
+104.25.79.41#美国 新泽西州-15#Cloudflare, Inc.
+104.26.8.8#美国 新泽西州-16#Cloudflare, Inc.
+104.27.21.118#美国 新泽西州-17#Cloudflare, Inc.
+172.64.229.129#美国 新泽西州-18#Cloudflare, Inc.
+172.64.229.142#美国 新泽西州-19#Cloudflare, Inc.
+172.67.181.6#美国 新泽西州-20#Cloudflare, Inc.
 
 104.16.241.229#美国 纽约州-1#Cloudflare, Inc.
 104.21.91.19#美国 纽约州-2#Cloudflare, Inc.
