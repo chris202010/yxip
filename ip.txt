@@ -38,17 +38,17 @@
 13.230.247.88:443#JP-17#zip.cm.edu.kg
 13.231.172.130:443#JP-18#zip.cm.edu.kg
 13.231.221.179:443#JP-19#zip.cm.edu.kg
-133.18.105.95:443#JP-20#zip.cm.edu.kg
-138.2.41.8:443#JP-21#zip.cm.edu.kg
-138.2.5.136:443#JP-22#zip.cm.edu.kg
-138.2.52.152:443#JP-23#zip.cm.edu.kg
-139.162.70.21:443#JP-24#zip.cm.edu.kg
-139.180.202.209:443#JP-25#zip.cm.edu.kg
-14.137.235.154:443#JP-26#zip.cm.edu.kg
-140.235.37.157:443#JP-27#zip.cm.edu.kg
-140.238.50.168:443#JP-28#zip.cm.edu.kg
-140.238.58.181:2053#JP-29#zip.cm.edu.kg
-140.83.50.165:443#JP-30#zip.cm.edu.kg
+132.243.30.210:443#JP-20#zip.cm.edu.kg
+133.18.105.95:443#JP-21#zip.cm.edu.kg
+138.2.21.53:443#JP-22#zip.cm.edu.kg
+138.2.31.37:443#JP-23#zip.cm.edu.kg
+138.2.41.8:443#JP-24#zip.cm.edu.kg
+138.2.5.136:443#JP-25#zip.cm.edu.kg
+138.2.52.152:443#JP-26#zip.cm.edu.kg
+138.3.214.112:8443#JP-27#zip.cm.edu.kg
+139.180.202.209:443#JP-28#zip.cm.edu.kg
+14.137.235.154:443#JP-29#zip.cm.edu.kg
+140.235.37.157:443#JP-30#zip.cm.edu.kg
 175.29.22.104:21027#JP-31#github
 175.29.22.111:21027#JP-32#github
 175.29.22.114:31027#JP-33#github
@@ -204,30 +204,21 @@
 190.93.246.67#哥斯达黎加 Provincia de San José-2#Cloudflare, Inc.
 190.93.247.169#哥斯达黎加 Provincia de San José-3#Cloudflare, Inc.
 
-104.16.159.63#美国 新泽西州-1#Cloudflare, Inc.
+104.16.104.206#美国 新泽西州-1#Cloudflare, Inc.
 104.16.232.223#美国 新泽西州-2#Cloudflare, Inc.
-104.17.101.68#美国 新泽西州-3#Cloudflare, Inc.
-104.17.105.168#美国 新泽西州-4#Cloudflare, Inc.
-104.17.116.110#美国 新泽西州-5#Cloudflare, Inc.
-104.17.127.110#美国 新泽西州-6#Cloudflare, Inc.
-104.17.189.108#美国 新泽西州-7#Cloudflare, Inc.
-104.17.209.49#美国 新泽西州-8#Cloudflare, Inc.
-104.17.216.112#美国 新泽西州-9#Cloudflare, Inc.
-104.17.217.102#美国 新泽西州-10#Cloudflare, Inc.
-104.17.223.118#美国 新泽西州-11#Cloudflare, Inc.
-104.17.61.235#美国 新泽西州-12#Cloudflare, Inc.
-104.18.228.35#美国 新泽西州-13#Cloudflare, Inc.
-104.18.33.174#美国 新泽西州-14#Cloudflare, Inc.
-104.18.36.157#美国 新泽西州-15#Cloudflare, Inc.
-104.18.37.119#美国 新泽西州-16#Cloudflare, Inc.
-104.18.39.106#美国 新泽西州-17#Cloudflare, Inc.
-104.18.46.179#美国 新泽西州-18#Cloudflare, Inc.
-104.18.47.193#美国 新泽西州-19#Cloudflare, Inc.
-104.27.21.118#美国 新泽西州-20#Cloudflare, Inc.
-172.64.152.116#美国 新泽西州-21#Cloudflare, Inc.
-172.64.153.12#美国 新泽西州-22#Cloudflare, Inc.
-172.64.153.75#美国 新泽西州-23#Cloudflare, Inc.
-172.64.229.69#美国 新泽西州-24#Cloudflare, Inc.
+104.17.127.110#美国 新泽西州-3#Cloudflare, Inc.
+104.17.221.232#美国 新泽西州-4#Cloudflare, Inc.
+104.18.228.35#美国 新泽西州-5#Cloudflare, Inc.
+104.18.6.8#美国 新泽西州-6#Cloudflare, Inc.
+104.20.51.21#美国 新泽西州-7#Cloudflare, Inc.
+104.20.53.230#美国 新泽西州-8#Cloudflare, Inc.
+104.20.59.129#美国 新泽西州-9#Cloudflare, Inc.
+104.20.60.26#美国 新泽西州-10#Cloudflare, Inc.
+104.20.61.149#美国 新泽西州-11#Cloudflare, Inc.
+104.27.21.118#美国 新泽西州-12#Cloudflare, Inc.
+172.64.229.179#美国 新泽西州-13#Cloudflare, Inc.
+172.67.164.254#美国 新泽西州-14#Cloudflare, Inc.
+172.67.65.25#美国 新泽西州-15#Cloudflare, Inc.
 
 104.16.241.229#美国 纽约州-1#Cloudflare, Inc.
 104.21.91.19#美国 纽约州-2#Cloudflare, Inc.
