@@ -204,6 +204,8 @@
 190.93.246.67#哥斯达黎加 Provincia de San José-2#Cloudflare, Inc.
 190.93.247.169#哥斯达黎加 Provincia de San José-3#Cloudflare, Inc.
 
+172.64.229.254#查询失败-1#未知ISP
+
 104.16.232.223#美国 新泽西州-1#Cloudflare, Inc.
 104.17.108.183#美国 新泽西州-2#Cloudflare, Inc.
 104.17.117.15#美国 新泽西州-3#Cloudflare, Inc.
@@ -218,7 +220,6 @@
 104.19.44.198#美国 新泽西州-12#Cloudflare, Inc.
 104.19.57.154#美国 新泽西州-13#Cloudflare, Inc.
 104.27.21.118#美国 新泽西州-14#Cloudflare, Inc.
-172.64.229.118#美国 新泽西州-15#Cloudflare, Inc.
 
 104.16.241.229#美国 纽约州-1#Cloudflare, Inc.
 104.21.91.19#美国 纽约州-2#Cloudflare, Inc.
