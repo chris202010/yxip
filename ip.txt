@@ -24,31 +24,31 @@
 104.238.148.149:443#JP-3#zip.cm.edu.kg
 104.238.150.161:443#JP-4#zip.cm.edu.kg
 104.238.161.103:443#JP-5#zip.cm.edu.kg
-107.191.53.84:443#JP-6#zip.cm.edu.kg
-108.160.135.122:443#JP-7#zip.cm.edu.kg
-108.160.136.71:443#JP-8#zip.cm.edu.kg
-108.61.160.16:443#JP-9#zip.cm.edu.kg
-108.61.181.4:8443#JP-10#zip.cm.edu.kg
-108.61.183.45:443#JP-11#zip.cm.edu.kg
-126.217.78.118:443#JP-12#zip.cm.edu.kg
-126.78.133.130:443#JP-13#zip.cm.edu.kg
-13.115.139.162:443#JP-14#zip.cm.edu.kg
-13.158.71.221:443#JP-15#zip.cm.edu.kg
-13.158.86.30:443#JP-16#zip.cm.edu.kg
-13.230.191.90:443#JP-17#zip.cm.edu.kg
-13.230.247.88:443#JP-18#zip.cm.edu.kg
-13.231.172.130:443#JP-19#zip.cm.edu.kg
-13.231.221.179:443#JP-20#zip.cm.edu.kg
-131.143.214.224:443#JP-21#zip.cm.edu.kg
-131.143.214.44:8443#JP-22#zip.cm.edu.kg
-132.243.30.210:443#JP-23#zip.cm.edu.kg
-133.18.105.95:443#JP-24#zip.cm.edu.kg
-138.2.21.53:443#JP-25#zip.cm.edu.kg
-138.2.31.37:443#JP-26#zip.cm.edu.kg
-138.2.41.8:443#JP-27#zip.cm.edu.kg
-138.2.5.136:443#JP-28#zip.cm.edu.kg
-138.2.52.152:443#JP-29#zip.cm.edu.kg
-138.3.214.112:8443#JP-30#zip.cm.edu.kg
+107.148.118.151:443#JP-6#zip.cm.edu.kg
+107.191.53.84:443#JP-7#zip.cm.edu.kg
+108.160.135.122:443#JP-8#zip.cm.edu.kg
+108.160.136.71:443#JP-9#zip.cm.edu.kg
+108.61.160.16:443#JP-10#zip.cm.edu.kg
+108.61.181.4:8443#JP-11#zip.cm.edu.kg
+108.61.183.45:443#JP-12#zip.cm.edu.kg
+126.217.78.118:443#JP-13#zip.cm.edu.kg
+126.78.133.130:443#JP-14#zip.cm.edu.kg
+13.115.139.162:443#JP-15#zip.cm.edu.kg
+13.158.71.221:443#JP-16#zip.cm.edu.kg
+13.158.86.30:443#JP-17#zip.cm.edu.kg
+13.193.106.143:443#JP-18#zip.cm.edu.kg
+13.193.212.73:443#JP-19#zip.cm.edu.kg
+13.230.191.90:443#JP-20#zip.cm.edu.kg
+13.230.247.88:443#JP-21#zip.cm.edu.kg
+13.231.172.130:443#JP-22#zip.cm.edu.kg
+13.231.221.179:443#JP-23#zip.cm.edu.kg
+131.143.214.224:443#JP-24#zip.cm.edu.kg
+131.143.214.44:8443#JP-25#zip.cm.edu.kg
+132.243.30.210:443#JP-26#zip.cm.edu.kg
+133.18.105.95:443#JP-27#zip.cm.edu.kg
+138.2.21.53:443#JP-28#zip.cm.edu.kg
+138.2.31.37:443#JP-29#zip.cm.edu.kg
+138.2.41.8:443#JP-30#zip.cm.edu.kg
 175.29.22.104:21027#JP-31#github
 175.29.22.111:21027#JP-32#github
 175.29.22.114:31027#JP-33#github
@@ -212,22 +212,13 @@
 104.17.185.91#美国 新泽西州-6#Cloudflare, Inc.
 104.17.215.87#美国 新泽西州-7#Cloudflare, Inc.
 104.18.228.35#美国 新泽西州-8#Cloudflare, Inc.
-104.18.35.97#美国 新泽西州-9#Cloudflare, Inc.
-104.18.43.105#美国 新泽西州-10#Cloudflare, Inc.
-104.18.43.177#美国 新泽西州-11#Cloudflare, Inc.
-104.18.44.113#美国 新泽西州-12#Cloudflare, Inc.
-104.18.45.30#美国 新泽西州-13#Cloudflare, Inc.
-104.18.47.235#美国 新泽西州-14#Cloudflare, Inc.
-104.19.158.100#美国 新泽西州-15#Cloudflare, Inc.
-104.19.42.99#美国 新泽西州-16#Cloudflare, Inc.
-104.19.43.154#美国 新泽西州-17#Cloudflare, Inc.
-104.19.44.198#美国 新泽西州-18#Cloudflare, Inc.
-104.19.57.154#美国 新泽西州-19#Cloudflare, Inc.
-104.27.21.118#美国 新泽西州-20#Cloudflare, Inc.
-172.64.146.226#美国 新泽西州-21#Cloudflare, Inc.
-172.64.147.21#美国 新泽西州-22#Cloudflare, Inc.
-172.64.150.16#美国 新泽西州-23#Cloudflare, Inc.
-172.64.157.91#美国 新泽西州-24#Cloudflare, Inc.
+104.19.158.100#美国 新泽西州-9#Cloudflare, Inc.
+104.19.42.99#美国 新泽西州-10#Cloudflare, Inc.
+104.19.43.154#美国 新泽西州-11#Cloudflare, Inc.
+104.19.44.198#美国 新泽西州-12#Cloudflare, Inc.
+104.19.57.154#美国 新泽西州-13#Cloudflare, Inc.
+104.27.21.118#美国 新泽西州-14#Cloudflare, Inc.
+172.64.229.118#美国 新泽西州-15#Cloudflare, Inc.
 
 104.16.241.229#美国 纽约州-1#Cloudflare, Inc.
 104.21.91.19#美国 纽约州-2#Cloudflare, Inc.
